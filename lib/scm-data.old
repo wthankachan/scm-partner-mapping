@@ -1,0 +1,178 @@
+{
+  "data": [
+    {
+      "industry": "CPG",
+      "capabilities": [
+        {
+          "capability": "E2E Supply Chain Planning",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "Demand Forecasting and Planning",
+              "alchemyURL": "https://alchemy.solutions.aws.dev/#/use-cases/view/23",
+              "solutionsLibraryURL": "https://aws.amazon.com/solutions/cpg/?ams%23interactive-card-vertical%23pattern-data--1165797646.filter=%257B%2522filters%2522%253A%255B%257B%2522id%2522%253A%2522GLOBAL%2523local-tags-solutions-use-case.or%2522%252C%2522value%2522%253A%255B%2522uc-cpg-10008%2522%255D%257D%255D%257D",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Latent View Analytics Corporation",
+                      "product": "Connected View",
+                      "prodcutURL": "https://www.latentview.com/connectedview/",
+                      "validated": "Yes",
+                      "marketplaceURL": "https://aws.amazon.com/marketplace/pp/prodview-dqwtyb7dpbtoc?applicationId=AWSMPContessa&ref_=beagle&sr=0-1",
+                      "regions": ["NAMER", "EMEA"]
+                    },
+                    {
+                      "name": "Deloitte",
+                      "product": "Converge",
+                      "prodcutURL": "https://www.latentview.com/connectedview/",
+                      "validated": "Yes",
+                      "marketplaceURL": "https://aws.amazon.com/marketplace/pp/prodview-dqwtyb7dpbtoc?applicationId=AWSMPContessa&ref_=beagle&sr=0-1",
+                      "regions": ["NAMER", "EMEA"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Partner-(G)SI"
+                },
+                {
+                  "type": "AWS"
+                }
+              ]
+            },
+            {
+              "usecase": "Supply and Inventory Planning"
+            },
+            {
+              "usecase": "Supply Chain Response Planning"
+            },
+            {
+              "usecase": "Integrated Business Planning"
+            },
+            {
+              "usecase": "Production Planning"
+            },
+            {
+              "usecase": "Replenishment and Allocation Planning"
+            }
+          ]
+        },
+        {
+          "capability": "Visibility and Transparency",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "Value Chain Transparency"
+            },
+            {
+              "usecase": "Supply Chain Visibility"
+            }
+          ]
+        },
+        {
+          "capability": "Optimization and Analytics",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "Network Design and Optimization"
+            },
+            {
+              "usecase": "Supply Chain Optimization"
+            }
+          ]
+        },
+        {
+          "capability": "Sourcing and Procurement",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Supplier Selection and Evaluation"
+            },
+            {
+              "usecase": "Contract Management"
+            },
+            {
+              "usecase": "PO planning"
+            },
+            {
+              "usecase": "Cost Optimization"
+            }
+          ]
+        },
+        {
+          "capability": "Logistics & Distribution",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Transportation Management"
+            },
+            {
+              "usecase": "Vehicle Routing & Scheduling"
+            },
+            {
+              "usecase": "Direct Store Delivery"
+            }
+          ]
+        },
+        {
+          "capability": "Warehouse Operations",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Warehouse Management"
+            },
+            {
+              "usecase": "Inventory Audit"
+            }
+          ]
+        },
+        {
+          "capability": "Order Fulfilment & Resolution",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Order Management and Fulfilment"
+            },
+            {
+              "usecase": "Direct Store Delivery (DSD)"
+            }
+          ]
+        },
+        {
+          "capability": "Sales & Channel Management",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Sales and Operations Execution"
+            }
+          ]
+        },
+        {
+          "capability": "Finance and Sustainability",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Carbon Accounting"
+            },
+            {
+              "usecase": "Accounts Receivable"
+            },
+            {
+              "usecase": "Circular Supply Chain"
+            },
+            {
+              "usecase": "ESG Reporting and Disclosures"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "industry": "Retail"
+    },
+    {
+      "industry": "QSR"
+    }
+  ]
+}

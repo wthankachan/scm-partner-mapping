@@ -1,0 +1,1874 @@
+{
+  "data": [
+    {
+      "industry": "CPG",
+      "capabilities": [
+        {
+          "capability": "Core Enterprise solution",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "SAP on AWS",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Enterprise Resource Planning (ERP)",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Accounts Receivable",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Infor",
+                      "product": "CloudSuite Food and Beverage",
+                      "persona": "CFO",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Highradius Technologies",
+                      "product": "Integrated Receivables",
+                      "persona": "CFO",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "MiT Systems Inc.",
+                      "product": "M Cloud ERP",
+                      "persona": "CFO",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sage",
+                      "product": "Sage X3",
+                      "persona": "CFO",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "SAP",
+                      "product": "SAP HANA",
+                      "persona": "CFO",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "capability": "E2E Supply Chain Planning",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "Demand Forecasting and Planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "AWS Service",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Amazon SageMaker Canvas",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Anaplan",
+                      "product": "Anaplan on AWS",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Fractal Analytics",
+                      "product": "Asper.ai - Dynamic Demand",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Vaco",
+                      "product": "Blue Yonder SC and CM to AWS for CPG",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "C3.ai",
+                      "product": "C3 AI Demand Forecasting",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Infor",
+                      "product": "CloudSuite Food and Beverage",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "LatentView Analytics Corporation",
+                      "product": "ConnectedView",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Deloitte",
+                      "product": "ConvergeCONSUMER: Forecasting",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Databricks",
+                      "product": "Databricks Lakehouse Fine-Grained Demand Forecasting Solution Accelerator",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "PEAK",
+                      "product": "Dynamic Inventory",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "FuturMaster",
+                      "product": "FuturMaster Bloom Demand Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "IBM Software and Technology",
+                      "product": "IBM Planning Analytics as a Service",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "MiT Systems Inc.",
+                      "product": "M Cloud ERP",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "o9 Solutions Inc.",
+                      "product": "o9 Solutions - AI/ML Forecasting and Demand Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Pecan",
+                      "product": "Pecan AI",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "QAD INC",
+                      "product": "QAD Digital Supply Chain Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "SAS",
+                      "product": "SAS Intelligent Planning Suite",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "SAS",
+                      "product": "SAS Viya",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Solvoyo Co",
+                      "product": "Solvoyo's Supply Chain Planning Suite",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Guidance",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Demand Forecasting & Planning on AWS",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Supply and Inventory Planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Vaco",
+                      "product": "Blue Yonder SC and CM to AWS for CPG",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "C3.ai",
+                      "product": "C3 AI Inventory Optimization",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Infor",
+                      "product": "CloudSuite Food and Beverage",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "LatentView Analytics Corporation",
+                      "product": "ConnectedView",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "FuturMaster",
+                      "product": "FuturMaster Bloom Demand Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy DMS - Distribution Management System",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "MiT Systems Inc.",
+                      "product": "M Cloud ERP",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "o9 Solutions Inc.",
+                      "product": "o9 Solutions - Demand Supply IBP Control Tower",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Palantir Technologies Inc.",
+                      "product": "Palantir Foundry",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "QAD INC",
+                      "product": "QAD Digital Supply Chain Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sage",
+                      "product": "Sage X3",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Solvoyo Co",
+                      "product": "Solvoyo's Supply Chain Planning Suite",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Supply Chain Response Planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Aera technology",
+                      "product": "Aera",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "C3.ai",
+                      "product": "C3 AI Supply Network Risk",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Slalom",
+                      "product": "Connected Planning for Tariffs",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "LatentView Analytics Corporation",
+                      "product": "ConnectedView",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "IBM",
+                      "product": "IBM Consulting Supply Chain Ensemble on AWS",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Interos",
+                      "product": "Interos Platform",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Integrated Business Planning (IBP)",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Anaplan",
+                      "product": "Anaplan on AWS",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "FuturMaster",
+                      "product": "FuturMaster Bloom Demand Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "IBM Software and Technology",
+                      "product": "IBM Planning Analytics as a Service",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "o9 Solutions Inc.",
+                      "product": "o9 Solutions - Digital IBP",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "QAD INC",
+                      "product": "QAD Digital Supply Chain Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Solvoyo Co",
+                      "product": "Solvoyo's Supply Chain Planning Suite",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Multi-enterprise Supply Chain Networks",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Production Planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Replenishment/Allocation Planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Merchandise & Assortment Planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            }
+          ]
+        },
+        {
+          "capability": "Visibility and Transparency",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "Value Chain Transparency",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Infosys Ltd",
+                      "product": "AI Next Supply Chain Traceability",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Esri",
+                      "product": "ArcGIS Enterprise",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Infor",
+                      "product": "CloudSuite Food and Beverage",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "CropIn Technology Solutions",
+                      "product": "Cropin Grow Cropin Connect Cropin Trace",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Descartes Labs",
+                      "product": "Enterprise Accelerator",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "HERE Last Mile",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "HERE Platform for Business",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "HERE Tour Planning",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "ESRI INDIA TECHNOLOGIES",
+                      "product": "IndoArcGIS Pro on Cloud",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Neurochain",
+                      "product": "Neurochain",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Samsara",
+                      "product": "Samsara Telematics",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "LiveEO",
+                      "product": "TradeAware - The essential solution for EUDR compliance",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Guidance",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Geospatial Insights for Sustainability on AWS",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Product Traceability on AWS",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Supply Chain Visibility",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Accenture",
+                      "product": "Accenture Supply Chain",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Infosys Ltd",
+                      "product": "AI Next Supply Chain Traceability",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Vaco",
+                      "product": "Blue Yonder SC and CM to AWS for CPG",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "C3.ai",
+                      "product": "C3 AI Supply Network Risk",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "LatentView Analytics Corporation",
+                      "product": "ConnectedView",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "FarEye Technologies Inc.",
+                      "product": "FarEye Technologies",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Fourkites",
+                      "product": "FourKites Visibility",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "HERE Last Mile",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "HERE Platform for Business",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "HERE Tour Planning",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "IBM",
+                      "product": "IBM Consulting Supply Chain Ensemble on AWS",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Interos",
+                      "product": "Interos Platform",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy CommandCenter",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "o9 Solutions Inc.",
+                      "product": "o9 Solutions - Demand Supply IBP Control Tower",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "QAD INC",
+                      "product": "QAD Digital Supply Chain Planning",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Samsara",
+                      "product": "Samsara Telematics",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Schuberg Philis",
+                      "product": "Schuberg Philis 100% Supply Chain",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Anaplan",
+                      "product": "Supply Chain Control Tower w/ Slalom (Tri Party Initiative)",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Guidance",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Supply Chain Control Tower Visibility on AWS",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Electronic Data Interchange (EDI)",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Traceability",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            }
+          ]
+        },
+        {
+          "capability": "Optimization",
+          "type": "Horizontal",
+          "usecases": [
+            {
+              "usecase": "Network Design and Optimization",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Supply Chain Optimization",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Box Size Optimization",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Process Automation",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Operational Productivity Tools",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            }
+          ]
+        },
+        {
+          "capability": "Sourcing and Procurement",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Supplier Selection and Evaluation",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Contract Management",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "PO planning",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Cost Optimization",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Sourcing and Procurement",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Infor",
+                      "product": "CloudSuite Food and Beverage",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Coupa Software",
+                      "product": "Coupa Business Spend Management Platform",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Jaggaer",
+                      "product": "Jaggaer One",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "QAD INC",
+                      "product": "QAD Digital Supply Chain Planning",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sage",
+                      "product": "Sage X3",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "SAP",
+                      "product": "SAP HANA",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "capability": "Logistics and Distribution",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Transportation Management",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "BlueRockTMS",
+                      "product": "BlueRockTMS",
+                      "persona": "VP Supply Chain & Logistics",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "MercuryGate International Inc",
+                      "product": "MercuryGate TMS",
+                      "persona": "VP Supply Chain & Logistics",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Princeton TMX",
+                      "product": "PTMX",
+                      "persona": "VP Supply Chain & Logistics",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "QAD INC",
+                      "product": "QAD Global Trade and Transportation Execution (GTTE)",
+                      "persona": "VP Supply Chain & Logistics",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Shipsy",
+                      "product": "Shipsy Logistics Management Platform",
+                      "persona": "VP Supply Chain & Logistics",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Vehicle Routing and Scheduling",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Direct Store Delivery (DSD)",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "FarEye Technologies Inc.",
+                      "product": "FarEye Technologies",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy Mobility AI Dynamic Route Optimization",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy SFA - Mobile App for Van Presales Merchandiser Direct Delivery Retail Ex",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Last Mile Delivery",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Yard Management",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Reverse Logistics",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            }
+          ]
+        },
+        {
+          "capability": "Warehouse Operations",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Warehouse Management",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Deposco",
+                      "product": "Deposco Bright Suite",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy DMS - Distribution Management System",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Pivotree Inc.",
+                      "product": "Pivotree Warehouse Management System (WMS)",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "TECSYS Inc.",
+                      "product": "TECSYS EliteSeries WMS",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Vinculum Solutions Pvt. Ltd.",
+                      "product": "Vinculum Solutions",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Infor",
+                      "product": "Warehouse Management System (WMS)",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "IoT for Warehouse",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Labor Management",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Inventory audit",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            }
+          ]
+        },
+        {
+          "capability": "Sales Channel and Order Fulfilment",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Order Management and Fulfillment",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Genpact",
+                      "product": "Cora OrderAssist",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Deposco",
+                      "product": "Deposco Bright Suite",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "VTEX",
+                      "product": "Ecommerce platform",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Fenix Commerce",
+                      "product": "Fenix Intelligent Delivery",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Fluent Commerce",
+                      "product": "Fluent Big Inventory",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Fluent Retail Pty Ltd",
+                      "product": "Fluent Order Management",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Kibo",
+                      "product": "Kibo's Unified Commerce Platform",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Adobe",
+                      "product": "Magento Commerce Cloud",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Nextuple Inc.",
+                      "product": "Nextuple Inventory",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Nextuple Inc.",
+                      "product": "Nextuple OMS Studio",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Nextuple Inc.",
+                      "product": "Nextuple Promise",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Nextuple Inc.",
+                      "product": "Nextuple Sourcing",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Cognizant",
+                      "product": "OMNI CLOUD OMS",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sage",
+                      "product": "Sage X3",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "IBM Software and Technology",
+                      "product": "Sterling Order Management - SW",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Guidance",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Perfect Order on AWS",
+                      "persona": "VP of eCommerce",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Distributed Order Management",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Channel Fulfilment and Allocation",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Returns and Reverse Logistic",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "Sales and Operations Execution (S&OE)",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy Mobility AI Dynamic Route Optimization",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Ivy Mobility Solutions Ltd.",
+                      "product": "Ivy SFA - Mobile App for Van Presales Merchandiser Direct Delivery Retail Ex",
+                      "persona": "VP of Supply Chain",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "capability": "Sustainability",
+          "type": "Vertical",
+          "usecases": [
+            {
+              "usecase": "Carbon Accounting",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Altruistiq",
+                      "product": "Altruistiq ESG Platform",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "BrainBox AI Inc.",
+                      "product": "BrainBox AI - HVAC Optimization Service",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Cool Planet Clarity Limited",
+                      "product": "Clarity",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Envizi",
+                      "product": "ENVIZI RESOURCE OPTIMIZATION PLATFORM",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "FlexZero",
+                      "product": "FlexZero - Carbon Accounting SaaS Solution",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "METRON",
+                      "product": "METRON SOLUTION",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Palantir Technologies Inc.",
+                      "product": "Palantir Foundry",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Persefoni AI Inc.",
+                      "product": "Persefoni Platform",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Bosch Global Software Technologies",
+                      "product": "Phantom",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sage",
+                      "product": "Sage Earth - Carbon Accounting Software",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "HERE Technologies",
+                      "product": "Sustainability reporting for Shipment Tracking",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sweep",
+                      "product": "Sweep",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Terrascope",
+                      "product": "Terrascope: Build a credible pathway to Net-Zero",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Unravel Carbon",
+                      "product": "Unravel Carbon Platform",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Guidance",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Carbon Accounting on AWS",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for SAP Sustainability Data Lake On AWS",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Sustainability Sourcing Assistant for SAP on AWS",
+                      "persona": "N/A",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "usecase": "Circular Supply Chain",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": []
+            },
+            {
+              "usecase": "ESG Reporting and Disclosures",
+              "alchemyURL": "TBD",
+              "solutionsLibraryURL": "TBD",
+              "solutions": [
+                {
+                  "type": "Partner Solution",
+                  "providers": [
+                    {
+                      "name": "Altruistiq",
+                      "product": "Altruistiq ESG Platform",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Databricks",
+                      "product": "Analyze ESG Performance",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Blue Prism",
+                      "product": "Blue Prism ESG Data Automation with FlexZero",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "C3.ai",
+                      "product": "C3 AI ESG",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Infor",
+                      "product": "CloudSuite Food and Beverage",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Envizi",
+                      "product": "ENVIZI RESOURCE OPTIMIZATION PLATFORM",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Clarity AI",
+                      "product": "ESG Data - Clarity AI",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Clevvi",
+                      "product": "ESG Data Quick Start",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "FlexZero",
+                      "product": "FlexZero - Carbon Accounting SaaS Solution",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "o9 Solutions Inc.",
+                      "product": "o9 Solutions - Demand Supply IBP Control Tower",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Persefoni AI Inc.",
+                      "product": "Persefoni Platform",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sage",
+                      "product": "Sage Earth - Carbon Accounting Software",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "SoftExpert Software S.A",
+                      "product": "SoftExpert Suite",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Sweep",
+                      "product": "Sweep",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Terrascope",
+                      "product": "Terrascope: Build a credible pathway to Net-Zero",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "LiveEO",
+                      "product": "TradeAware - The essential solution for EUDR compliance",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Clevvi",
+                      "product": "Viresgo ESG Data Enterprise",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "Workiva",
+                      "product": "Wdesk",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                },
+                {
+                  "type": "Guidance",
+                  "providers": [
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Querying Sustainability Documents Using Generative AI for ESG Reporting on AWS",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for SAP Sustainability Control Tower on AWS",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    },
+                    {
+                      "name": "AWS",
+                      "product": "Guidance for Sustainability Sourcing Assistant for SAP on AWS",
+                      "persona": "Chief Sustainability Officer",
+                      "productURL": "TBD",
+                      "validated": "Yes",
+                      "marketplaceURL": "TBD",
+                      "regions": ["NAMER"]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "industry": "Retail"
+    },
+    {
+      "industry": "QSR"
+    }
+  ]
+}

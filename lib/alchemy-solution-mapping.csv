@@ -1,0 +1,43 @@
+Type,Capability,UseCase
+Horizontal,Core Enterprise solution,SAP on AWS
+Horizontal,Core Enterprise solution,Enterprise Resource Planning (ERP)
+Horizontal,Core Enterprise solution,Accounts Receivable
+Horizontal,E2E Supply Chain Planning,Demand Forecasting and Planning
+Horizontal,E2E Supply Chain Planning,Supply and Inventory Planning
+Horizontal,E2E Supply Chain Planning,Supply Chain Response Planning
+Horizontal,E2E Supply Chain Planning,Integrated Business Planning (IBP)
+Horizontal,E2E Supply Chain Planning,Multi-enterprise Supply Chain Networks
+Horizontal,E2E Supply Chain Planning,Production Planning
+Horizontal,E2E Supply Chain Planning,Replenishment/Allocation Planning
+Horizontal,E2E Supply Chain Planning,Merchandise &amp; Assortment Planning
+Horizontal,Visibility and Transparency,Value Chain Transparency
+Horizontal,Visibility and Transparency,Supply Chain Visibility
+Horizontal,Visibility and Transparency,Electronic Data Interchange (EDI)
+Horizontal,Visibility and Transparency,Traceability, Lineage, &amp; Recalls
+Horizontal,Optimization,Network Design and Optimization
+Horizontal,Optimization,Supply Chain Optimization
+Horizontal,Optimization,Box Size Optimization
+Horizontal,Optimization,Process Automation
+Horizontal,Optimization,Operational Productivity Tools
+Vertical,Sourcing and Procurement,Supplier Selection and Evaluation
+Vertical,Sourcing and Procurement,Contract Management
+Vertical,Sourcing and Procurement,PO planning
+Vertical,Sourcing and Procurement,Cost Optimization
+Vertical,Logistics and Distribution,Transportation Management
+Vertical,Logistics and Distribution,Vehicle Routing and Scheduling
+Vertical,Logistics and Distribution,Direct Store Delivery (DSD)
+Vertical,Logistics and Distribution,Last Mile Delivery
+Vertical,Logistics and Distribution,Yard Management
+Vertical,Logistics and Distribution,Reverse Logistics
+Vertical,Warehouse Operations,Warehouse Management
+Vertical,Warehouse Operations,IoT for Warehouse
+Vertical,Warehouse Operations,Labor Management
+Vertical,Warehouse Operations,Inventory audit
+Vertical,Sales Channel and Order Fulfilment,Order Management and Fulfillment
+Vertical,Sales Channel and Order Fulfilment,Distributed Order Management
+Vertical,Sales Channel and Order Fulfilment,Channel Fulfilment and Allocation
+Vertical,Sales Channel and Order Fulfilment,Returns and Reverse Logistic
+Vertical,Sales Channel and Order Fulfilment,Sales and Operations Execution (S&amp;OE)
+Vertical,Sustainability,Carbon Accounting
+Vertical,Sustainability,Circular Supply Chain
+Vertical,Sustainability,ESG Reporting and Disclosures

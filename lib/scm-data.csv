@@ -1,0 +1,159 @@
+Domain,Use Case,Solution,Partner Name,Solution Type,Target Persona,Sales Play
+Consumer Packaged Goods,Accounts Receivable,CloudSuite Food and Beverage,Infor,Partner Solution,CFO,N/A
+Consumer Packaged Goods,Accounts Receivable,Integrated Receivables,Highradius Technologies,Partner Solution,CFO,N/A
+Consumer Packaged Goods,Accounts Receivable,M Cloud ERP,MiT Systems Inc.,Partner Solution,CFO,N/A
+Consumer Packaged Goods,Accounts Receivable,Sage X3,Sage,Partner Solution,CFO,N/A
+Consumer Packaged Goods,Accounts Receivable,SAP HANA,SAP,Partner Solution,CFO,N/A
+Consumer Packaged Goods,Carbon Accounting,Altruistiq ESG Platform,Altruistiq,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,BrainBox AI - HVAC Optimization Service,BrainBox AI Inc.,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Clarity,Cool Planet Clarity Limited,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,ENVIZI RESOURCE OPTIMIZATION PLATFORM,Envizi,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,FlexZero - Carbon Accounting SaaS Solution,FlexZero,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Guidance for Carbon Accounting on AWS,AWS,Guidance,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Guidance for SAP Sustainability Data Lake On AWS,AWS,Guidance,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Guidance for Sustainability Sourcing Assistant for SAP on AWS,AWS,Guidance,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,METRON SOLUTION,METRON,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Palantir Foundry,Palantir Technologies Inc.,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Persefoni Platform,Persefoni AI Inc.,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Phantom,Bosch Global Software Technologies,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Sage Earth - Carbon Accounting Software,Sage,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Sustainability reporting for Shipment Tracking,HERE Technologies,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Sweep,Sweep,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Terrascope: Build a credible pathway to Net-Zero,Terrascope,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Carbon Accounting,Unravel Carbon Platform,Unravel Carbon,Partner Solution,N/A,Carbon Accounting
+Consumer Packaged Goods,Demand Forecasting and Planning,Amazon SageMaker Canvas,AWS,AWS Service,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Anaplan on AWS,Anaplan,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Asper.ai - Dynamic Demand,Fractal Analytics,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Blue Yonder SC and CM to AWS for CPG,Vaco,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,C3 AI Demand Forecasting,C3.ai,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,CloudSuite Food and Beverage,Infor,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,ConnectedView,LatentView Analytics Corporation,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,ConvergeCONSUMER: Forecasting,Deloitte,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Databricks Lakehouse Fine-Grained Demand Forecasting Solution Accelerator,Databricks,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Dynamic Inventory,PEAK,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,FuturMaster Bloom Demand Planning,FuturMaster,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Guidance for Demand Forecasting & Planning on AWS,AWS,Guidance,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,IBM Planning Analytics as a Service,IBM Software and Technology,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,M Cloud ERP,MiT Systems Inc.,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,o9 Solutions - AI/ML Forecasting and Demand Planning,o9 Solutions Inc.,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Pecan AI,Pecan,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,QAD Digital Supply Chain Planning,QAD INC,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,SAS Intelligent Planning Suite,SAS,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,SAS Viya,SAS,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Demand Forecasting and Planning,Solvoyo's Supply Chain Planning Suite,Solvoyo Co,Partner Solution,VP of Supply Chain,Demand Forecasting and Planning
+Consumer Packaged Goods,Direct Store Delivery (DSD),FarEye Technologies,FarEye Technologies Inc.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Direct Store Delivery (DSD),Ivy Mobility AI Dynamic Route Optimization,Ivy Mobility Solutions Ltd.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Direct Store Delivery (DSD),Ivy SFA - Mobile App for Van Presales Merchandiser Direct Delivery Retail Ex,Ivy Mobility Solutions Ltd.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,ESG Reporting and Disclosures,Altruistiq ESG Platform,Altruistiq,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Analyze ESG Performance,Databricks,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Blue Prism ESG Data Automation with FlexZero,Blue Prism,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,C3 AI ESG,C3.ai,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,CloudSuite Food and Beverage,Infor,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,ENVIZI RESOURCE OPTIMIZATION PLATFORM,Envizi,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,ESG Data - Clarity AI,Clarity AI,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,ESG Data Quick Start,Clevvi,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,FlexZero - Carbon Accounting SaaS Solution,FlexZero,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Guidance for Querying Sustainability Documents Using Generative AI for ESG Reporting on AWS,AWS,Guidance,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Guidance for SAP Sustainability Control Tower on AWS,AWS,Guidance,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Guidance for Sustainability Sourcing Assistant for SAP on AWS,AWS,Guidance,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,o9 Solutions - Demand Supply IBP Control Tower,o9 Solutions Inc.,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Persefoni Platform,Persefoni AI Inc.,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Sage Earth - Carbon Accounting Software,Sage,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,SoftExpert Suite,SoftExpert Software S.A,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Sweep,Sweep,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Terrascope: Build a credible pathway to Net-Zero,Terrascope,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,TradeAware - The essential solution for EUDR compliance,LiveEO,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Viresgo ESG Data Enterprise,Clevvi,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,ESG Reporting and Disclosures,Wdesk,Workiva,Partner Solution,Chief Sustainability Officer,ESG Reporting & Disclosures
+Consumer Packaged Goods,Integrated Business Planning (IBP),Anaplan on AWS,Anaplan,Partner Solution,VP of Supply Chain,Integrated Business Planning
+Consumer Packaged Goods,Integrated Business Planning (IBP),FuturMaster Bloom Demand Planning,FuturMaster,Partner Solution,VP of Supply Chain,Integrated Business Planning
+Consumer Packaged Goods,Integrated Business Planning (IBP),IBM Planning Analytics as a Service,IBM Software and Technology,Partner Solution,VP of Supply Chain,Integrated Business Planning
+Consumer Packaged Goods,Integrated Business Planning (IBP),o9 Solutions - Digital IBP,o9 Solutions Inc.,Partner Solution,VP of Supply Chain,Integrated Business Planning
+Consumer Packaged Goods,Integrated Business Planning (IBP),QAD Digital Supply Chain Planning,QAD INC,Partner Solution,VP of Supply Chain,Integrated Business Planning
+Consumer Packaged Goods,Integrated Business Planning (IBP),Solvoyo's Supply Chain Planning Suite,Solvoyo Co,Partner Solution,VP of Supply Chain,Integrated Business Planning
+Consumer Packaged Goods,Order Management and Fulfillment,Cora OrderAssist,Genpact,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Deposco Bright Suite,Deposco,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Ecommerce platform,VTEX,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Fenix Intelligent Delivery,Fenix Commerce,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Fluent Big Inventory,Fluent Commerce,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Fluent Order Management,Fluent Retail Pty Ltd,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Guidance for Perfect Order on AWS,AWS,Guidance,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Kibo's Unified Commerce Platform,Kibo,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Magento Commerce Cloud,Adobe,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Nextuple Inventory,Nextuple Inc.,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Nextuple OMS Studio,Nextuple Inc.,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Nextuple Promise,Nextuple Inc.,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Nextuple Sourcing,Nextuple Inc.,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,OMNI CLOUD OMS,Cognizant,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Sage X3,Sage,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Order Management and Fulfillment,Sterling Order Management - SW,IBM Software and Technology,Partner Solution,VP of eCommerce,Order Management & Fulfillment
+Consumer Packaged Goods,Sales and Operations Execution (S&OE),Ivy Mobility AI Dynamic Route Optimization,Ivy Mobility Solutions Ltd.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sales and Operations Execution (S&OE),Ivy SFA - Mobile App for Van Presales Merchandiser Direct Delivery Retail Ex,Ivy Mobility Solutions Ltd.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sourcing and Procurement,CloudSuite Food and Beverage,Infor,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sourcing and Procurement,Coupa Business Spend Management Platform,Coupa Software,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sourcing and Procurement,Jaggaer One,Jaggaer,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sourcing and Procurement,QAD Digital Supply Chain Planning,QAD INC,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sourcing and Procurement,Sage X3,Sage,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Sourcing and Procurement,SAP HANA,SAP,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,Blue Yonder SC and CM to AWS for CPG,Vaco,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,C3 AI Inventory Optimization,C3.ai,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,CloudSuite Food and Beverage,Infor,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,ConnectedView,LatentView Analytics Corporation,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,FuturMaster Bloom Demand Planning,FuturMaster,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,Ivy DMS - Distribution Management System,Ivy Mobility Solutions Ltd.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,M Cloud ERP,MiT Systems Inc.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,o9 Solutions - Demand Supply IBP Control Tower,o9 Solutions Inc.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,Palantir Foundry,Palantir Technologies Inc.,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,QAD Digital Supply Chain Planning,QAD INC,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,Sage X3,Sage,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply and Inventory Planning,Solvoyo's Supply Chain Planning Suite,Solvoyo Co,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Response Planning,Aera,Aera technology,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Response Planning,C3 AI Supply Network Risk,C3.ai,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Response Planning,Connected Planning for Tariffs,Slalom,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Response Planning,ConnectedView,LatentView Analytics Corporation,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Response Planning,IBM Consulting Supply Chain Ensemble on AWS,IBM,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Response Planning,Interos Platform,Interos,Partner Solution,VP of Supply Chain,N/A
+Consumer Packaged Goods,Supply Chain Visibility,Accenture Supply Chain,Accenture,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,AI Next Supply Chain Traceability,Infosys Ltd,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Blue Yonder SC and CM to AWS for CPG,Vaco,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,C3 AI Supply Network Risk,C3.ai,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,ConnectedView,LatentView Analytics Corporation,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,FarEye Technologies,FarEye Technologies Inc.,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,FourKites Visibility,Fourkites,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Guidance for Supply Chain Control Tower Visibility on AWS,AWS,Guidance,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,HERE Last Mile,HERE Technologies,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,HERE Platform for Business,HERE Technologies,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,HERE Tour Planning,HERE Technologies,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,IBM Consulting Supply Chain Ensemble on AWS,IBM,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Interos Platform,Interos,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Ivy CommandCenter,Ivy Mobility Solutions Ltd.,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,o9 Solutions - Demand Supply IBP Control Tower,o9 Solutions Inc.,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,QAD Digital Supply Chain Planning,QAD INC,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Samsara Telematics,Samsara,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Schuberg Philis 100% Supply Chain,Schuberg Philis,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Supply Chain Visibility,Supply Chain Control Tower w/ Slalom (Tri Party Initiative),Anaplan,Partner Solution,N/A,Supply Chain Visibility for CPG
+Consumer Packaged Goods,Transportation Management,BlueRockTMS,BlueRockTMS,Partner Solution,VP Supply Chain & Logistics,Transportation Management
+Consumer Packaged Goods,Transportation Management,MercuryGate TMS,MercuryGate International Inc,Partner Solution,VP Supply Chain & Logistics,Transportation Management
+Consumer Packaged Goods,Transportation Management,PTMX,Princeton TMX,Partner Solution,VP Supply Chain & Logistics,Transportation Management
+Consumer Packaged Goods,Transportation Management,QAD Global Trade and Transportation Execution (GTTE),QAD INC,Partner Solution,VP Supply Chain & Logistics,Transportation Management
+Consumer Packaged Goods,Transportation Management,Shipsy Logistics Management Platform,Shipsy,Partner Solution,VP Supply Chain & Logistics,Transportation Management
+Consumer Packaged Goods,Value Chain Transparency,AI Next Supply Chain Traceability,Infosys Ltd,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,ArcGIS Enterprise,Esri,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,CloudSuite Food and Beverage,Infor,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,Cropin Grow Cropin Connect Cropin Trace,CropIn Technology Solutions,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,Enterprise Accelerator,Descartes Labs,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,Guidance for Geospatial Insights for Sustainability on AWS,AWS,Guidance,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,Guidance for Product Traceability on AWS,AWS,Guidance,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,HERE Last Mile,HERE Technologies,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,HERE Platform for Business,HERE Technologies,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,HERE Tour Planning,HERE Technologies,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,IndoArcGIS Pro on Cloud,ESRI INDIA TECHNOLOGIES,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,Neurochain,Neurochain,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,Samsara Telematics,Samsara,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Value Chain Transparency,TradeAware - The essential solution for EUDR compliance,LiveEO,Partner Solution,Chief Sustainability Officer,Value Chain Transparency
+Consumer Packaged Goods,Warehouse Management,Deposco Bright Suite,Deposco,Partner Solution,VP of Supply Chain,Warehouse Management
+Consumer Packaged Goods,Warehouse Management,Ivy DMS - Distribution Management System,Ivy Mobility Solutions Ltd.,Partner Solution,VP of Supply Chain,Warehouse Management
+Consumer Packaged Goods,Warehouse Management,Pivotree Warehouse Management System (WMS),Pivotree Inc.,Partner Solution,VP of Supply Chain,Warehouse Management
+Consumer Packaged Goods,Warehouse Management,TECSYS EliteSeries WMS,TECSYS Inc.,Partner Solution,VP of Supply Chain,Warehouse Management
+Consumer Packaged Goods,Warehouse Management,Vinculum Solutions,Vinculum Solutions Pvt. Ltd.,Partner Solution,VP of Supply Chain,Warehouse Management
+Consumer Packaged Goods,Warehouse Management,Warehouse Management System (WMS),Infor,Partner Solution,VP of Supply Chain,Warehouse Management
